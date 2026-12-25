@@ -115,6 +115,7 @@ section h2{
 
 #skills ul{
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     list-style: none;
 }
@@ -133,7 +134,7 @@ section h2{
     background-color: #0f172a;
 }
 
-#project p{
+#projects p{
     color: #cbd5e1;
 }
 
