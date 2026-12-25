@@ -152,3 +152,18 @@ footer{
     background-color: #020617;
     color: #94a3b8;
 }
+
+
+/* Responsive Screen */
+
+@media (min-width: 768px){
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul{
+        flex: wrap;
+        justify-content: center;
+    }
+}
