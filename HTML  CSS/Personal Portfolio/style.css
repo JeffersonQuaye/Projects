@@ -12,6 +12,7 @@
     --background-color: #0f172a;
     --text-color: white;
     --muted-color: #cbd5e1;
+    --shadow: #666;
 }
 
 
@@ -166,13 +167,13 @@ section h2{
 .project-card{
     background-color: var(--secondary-color);
     padding: 10px;
-    border-radius: 20px;
-    transition: 1.5s ease;
+    border-radius: 25px;
+    transition: 0.3s ease;
 }
 
 .project-card:hover{
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px var(--muted-color);
+    box-shadow: 0 8px 20px var(--shadow);
 }
 
 /* Contact Section */
