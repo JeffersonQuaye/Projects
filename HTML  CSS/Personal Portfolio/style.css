@@ -167,6 +167,12 @@ section h2{
     background-color: var(--secondary-color);
     padding: 10px;
     border-radius: 20px;
+    transition: 1.5s;
+}
+
+.project-card:hover{
+    transform: translateY(-5px);
+    box-shadow: var(--muted-color) 5px;
 }
 
 /* Contact Section */
