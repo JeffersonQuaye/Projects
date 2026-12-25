@@ -157,6 +157,11 @@ section h2{
     color: var(--muted-color);
 }
 
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
 /* Contact Section */
 
 #contact{
