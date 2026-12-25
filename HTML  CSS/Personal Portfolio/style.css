@@ -72,6 +72,8 @@ nav a:hover{
 #home p{
     color: #cbd5e1;
     margin-bottom: 15px;
+    max-width: 700px;
+    line-height: 1.7;
 }
 
 #home a{
