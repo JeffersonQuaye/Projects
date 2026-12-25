@@ -163,6 +163,12 @@ section h2{
     gap: 20px;
 }
 
+.project-card{
+    background-color: var(--secondary-color);
+    padding: 10px;
+    border-radius: 20px;
+}
+
 /* Contact Section */
 
 #contact{
