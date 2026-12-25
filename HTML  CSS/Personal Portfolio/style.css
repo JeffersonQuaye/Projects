@@ -92,7 +92,7 @@ nav a:hover{
     color: var(--background-color);
     text-decoration: none;
     padding: 12px 25px;
-    border-radius: 8px;
+    border-radius: 30px;
     font-weight: bold;
     transition: 1s;
 }
@@ -144,7 +144,7 @@ section h2{
     color: var(--background-color);
     font-weight: bold;
     padding: 10px;
-    border-radius: 20px;
+    border-radius: 30px;
 }
 
 /* Project Section */
