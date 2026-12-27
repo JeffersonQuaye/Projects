@@ -168,7 +168,20 @@ section p{
     color: var(--background-color);
     font-weight: bold;
     padding: 10px;
-    border-radius: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+#skills ul li:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px var(--shadow);
+    background-color: #020617;
+    color: var(--muted-color);
+}
+
+#skills ul li:focus-visible{
+    outline: 2px solid var(--primary-color);
+    outline-offset: 5px ;
 }
 
 /* Project Section */
