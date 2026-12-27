@@ -177,7 +177,8 @@ section p{
 .project-card{
     background-color: var(--secondary-color);
     padding: 10px;
-    border-radius: 25px;
+    border: 1px solid var(--shadow);
+    border-radius: 10px;
     transition: 0.3s ease;
 }
 
