@@ -12,7 +12,8 @@
     --background-color: #0f172a;
     --text-color: white;
     --muted-color: #cbd5e1;
-    --shadow: rgba(102, 102, 102, 0.5);
+    --border-color: rgba(255, 255, 255, 0.1);
+    --shadow: rgba(0, 0, 0, 0.3);
 }
 
 
@@ -102,6 +103,8 @@ nav a:hover{
 }
 
 #home a:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px var(--shadow);
     background-color: #020617;
     color: var(--muted-color);
 }
@@ -177,7 +180,7 @@ section p{
 .project-card{
     background-color: var(--secondary-color);
     padding: 10px;
-    border: 1px solid var(--shadow);
+    border: 1px solid var(--border-color);
     border-radius: 10px;
     transition: 0.3s ease;
 }
