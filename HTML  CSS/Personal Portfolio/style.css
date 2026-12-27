@@ -61,7 +61,7 @@ nav a:hover{
 
 nav a:focus-visible{
     outline: 2px solid var(--primary-color);
-    outline-offset: 5px ;
+    outline-offset: 5px;
 }
 
 
@@ -116,7 +116,7 @@ nav a:focus-visible{
 
 #home a:focus-visible{
     outline: 2px solid var(--primary-color);
-    outline-offset: 5px ;
+    outline-offset: 5px;
 }
 
 /* General Section */
@@ -179,7 +179,7 @@ section p{
 
 #skills ul li:focus-visible{
     outline: 2px solid var(--primary-color);
-    outline-offset: 5px ;
+    outline-offset: 5px;
 }
 
 /* Project Section */
