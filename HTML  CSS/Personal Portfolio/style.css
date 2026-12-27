@@ -39,7 +39,7 @@ nav{
     align-items: center;
 }
 
-nav h2{
+nav p{
     color: var(--primary-color);
 }
 
