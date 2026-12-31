@@ -224,7 +224,7 @@ section p{
     margin-top: 10px;
     color: var(--primary-color);
     border: 1px solid var(--border-color);
-    border-radius: 5px;
+    border-radius: 10px;
     padding: 5px 10px;
 }
 
