@@ -187,6 +187,9 @@ section p{
 
 #projects{
     background-color: var(--background-color);
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 
 #projects p{
@@ -200,6 +203,9 @@ section p{
 }
 
 .project-card{
+    display: flex;
+    flex-direction: column;
+
     background-color: var(--secondary-color);
     padding: 10px;
     border: 1px solid var(--border-color);
@@ -215,6 +221,10 @@ section p{
 .project-card:hover{
     transform: translateY(-5px);
     box-shadow: 0 8px 20px var(--shadow);
+}
+
+.project-card .project-status{
+    margin-top: auto;
 }
 
 #projects p.project-status{
